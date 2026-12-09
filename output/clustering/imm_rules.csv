@@ -1,0 +1,6 @@
+cluster,rule,feature_set
+1,area <= 135222 AND length_gap <= 129.370817567,size_and_shape
+2,area <= 135222 AND length_gap > 129.370817567,size_and_shape
+0,area > 135222,size_and_shape
+1,area <= 107911,area_only
+0,area > 107911,area_only

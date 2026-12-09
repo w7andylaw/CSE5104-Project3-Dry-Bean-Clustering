@@ -1,0 +1,10 @@
+source_row,area,length_gap,hull_gap,k-means,Ward,DBSCAN,HDBSCAN,IMM,IMM_checks,variety,reason,feature_set
+271,34924.0,76.67986168826198,3068.0,2,1,-1,-1,1,2,SEKER,IMM and k-means disagree,size_and_shape
+1923,48644.0,130.79746745114304,535.0,1,0,0,0,2,2,SEKER,IMM and k-means disagree,size_and_shape
+1972,50645.0,129.587418356117,518.0,1,0,0,0,2,2,SEKER,IMM and k-means disagree,size_and_shape
+271,34924.0,76.67986168826198,3068.0,2,1,-1,-1,1,2,SEKER,HDBSCAN left unassigned,size_and_shape
+364,35511.0,19.990781338548402,1130.0,1,0,-1,-1,1,2,SEKER,HDBSCAN left unassigned,size_and_shape
+1319,41197.0,40.83672751009354,1311.0,1,0,-1,-1,1,2,SEKER,HDBSCAN left unassigned,size_and_shape
+3350,117034.0,74.7086786105524,985.0,0,0,-1,-1,0,1,BOMBAY,HDBSCAN left unassigned,area_only
+3866,237270.0,325.22285451388177,3401.0,0,1,-1,-1,0,1,BOMBAY,HDBSCAN left unassigned,area_only
+3867,241322.0,299.0033726782295,2997.0,0,1,-1,-1,0,1,BOMBAY,HDBSCAN left unassigned,area_only
